@@ -1,0 +1,15 @@
+{
+  "name": "gatekeeper-server",
+  "version": "1.0.0",
+  "description": "Node.js backend for the Gatekeeper App",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5"
+  }
+}
